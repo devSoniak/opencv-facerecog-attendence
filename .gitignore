@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+
+# Personal data: face photos, encodings, attendance
+known_faces/
+encodings.pkl
+attendance.csv
